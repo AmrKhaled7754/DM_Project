@@ -127,7 +127,7 @@ prob = model.predict_proba(new_patient[selected])[0][1]
 print("Prediction:", "Has heart disease" if result == 1 else "No heart disease")
 print("Probability:", round(prob, 2))
 
-# [new] second patient (healthy profile)
+# second patient (healthy profile)
 new_patient2 = pd.DataFrame([{
     "age": 30, "gender": 2, "height": 178, "weight": 70,
     "ap_hi": 115, "ap_lo": 75, "cholesterol": 1, "gluc": 1,
